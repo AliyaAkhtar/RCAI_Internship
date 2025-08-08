@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document id="1nA85ebBfm3rH0fDNEfz8R7gpOTziX3CX">
+	<name>Rahim Yar Khan Testing</name>
+	<Schema name="__managed_schema" id="__managed_schema">
+		<SimpleField type="string" name="COL52AAF054DE627C4A">
+			<displayName>&lt;b&gt;Name&lt;/b&gt;</displayName>
+		</SimpleField>
+		<SimpleField type="string" name="COL52AAF054DE199B6F">
+			<displayName>&lt;b&gt;FolderPath&lt;/b&gt;</displayName>
+		</SimpleField>
+		<SimpleField type="int" name="COL52AAF054DE20A6B4">
+			<displayName>&lt;b&gt;AltMode&lt;/b&gt;</displayName>
+		</SimpleField>
+		<SimpleField type="double" name="COL52AAF054DEB005EF">
+			<displayName>&lt;b&gt;Base&lt;/b&gt;</displayName>
+		</SimpleField>
+		<SimpleField type="int" name="COL52AAF054DE86C829">
+			<displayName>&lt;b&gt;Clamped&lt;/b&gt;</displayName>
+		</SimpleField>
+		<SimpleField type="int" name="COL52AAF054DE34BB9C">
+			<displayName>&lt;b&gt;Extruded&lt;/b&gt;</displayName>
+		</SimpleField>
+		<SimpleField type="string" name="COL52AAF054DEE9E1EB">
+			<displayName>&lt;b&gt;Snippet&lt;/b&gt;</displayName>
+		</SimpleField>
+		<SimpleField type="string" name="COL52AAF054DF642409">
+			<displayName>&lt;b&gt;PopupInfo&lt;/b&gt;</displayName>
+		</SimpleField>
+		<SimpleField type="double" name="COL52AAF054DF951C35">
+			<displayName>&lt;b&gt;Shape_Leng&lt;/b&gt;</displayName>
+		</SimpleField>
+		<SimpleField type="double" name="COL52AAF054DFE485CC">
+			<displayName>&lt;b&gt;Shape_Area&lt;/b&gt;</displayName>
+		</SimpleField>
+	</Schema>
+	<gx:CascadingStyle kml:id="__managed_style_296392B42435CD44E1FA">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<text><![CDATA[<table border="0">
+  <tr><td><b>Name</b></td><td>$[__managed_schema/COL52AAF054DE627C4A]</td></tr>
+  <tr><td><b>FolderPath</b></td><td>$[__managed_schema/COL52AAF054DE199B6F]</td></tr>
+  <tr><td><b>SymbolID</b></td><td>$[170_cotton/SymbolID]</td></tr>
+  <tr><td><b>AltMode</b></td><td>$[__managed_schema/COL52AAF054DE20A6B4]</td></tr>
+  <tr><td><b>Base</b></td><td>$[__managed_schema/COL52AAF054DEB005EF]</td></tr>
+  <tr><td><b>Clamped</b></td><td>$[__managed_schema/COL52AAF054DE86C829]</td></tr>
+  <tr><td><b>Extruded</b></td><td>$[__managed_schema/COL52AAF054DE34BB9C]</td></tr>
+  <tr><td><b>Snippet</b></td><td>$[__managed_schema/COL52AAF054DEE9E1EB]</td></tr>
+  <tr><td><b>PopupInfo</b></td><td>$[__managed_schema/COL52AAF054DF642409]</td></tr>
+  <tr><td><b>Shape_Leng</b></td><td>$[__managed_schema/COL52AAF054DF951C35]</td></tr>
+  <tr><td><b>Shape_Area</b></td><td>$[__managed_schema/COL52AAF054DFE485CC]</td></tr>
+</table>
+]]></text>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CA2A99DD935CD44E1FA">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<text><![CDATA[<table border="0">
+  <tr><td><b>Name</b></td><td>$[__managed_schema/COL52AAF054DE627C4A]</td></tr>
+  <tr><td><b>FolderPath</b></td><td>$[__managed_schema/COL52AAF054DE199B6F]</td></tr>
+  <tr><td><b>SymbolID</b></td><td>$[170_cotton/SymbolID]</td></tr>
+  <tr><td><b>AltMode</b></td><td>$[__managed_schema/COL52AAF054DE20A6B4]</td></tr>
+  <tr><td><b>Base</b></td><td>$[__managed_schema/COL52AAF054DEB005EF]</td></tr>
+  <tr><td><b>Clamped</b></td><td>$[__managed_schema/COL52AAF054DE86C829]</td></tr>
+  <tr><td><b>Extruded</b></td><td>$[__managed_schema/COL52AAF054DE34BB9C]</td></tr>
+  <tr><td><b>Snippet</b></td><td>$[__managed_schema/COL52AAF054DEE9E1EB]</td></tr>
+  <tr><td><b>PopupInfo</b></td><td>$[__managed_schema/COL52AAF054DF642409]</td></tr>
+  <tr><td><b>Shape_Leng</b></td><td>$[__managed_schema/COL52AAF054DF951C35]</td></tr>
+  <tr><td><b>Shape_Area</b></td><td>$[__managed_schema/COL52AAF054DFE485CC]</td></tr>
+</table>
+]]></text>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0F46EE273335CD44E1FA">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CA2A99DD935CD44E1FA</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_296392B42435CD44E1FA</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="52AAF05337000003">
+		<name>Field 170</name>
+		<styleUrl>#__managed_style_0F46EE273335CD44E1FA</styleUrl>
+		<ExtendedData>
+			<SchemaData schemaUrl="#__managed_schema">
+				<SimpleData name="COL52AAF054DE627C4A">Wheat ID: 170 shahidameen</SimpleData>
+				<SimpleData name="COL52AAF054DE199B6F">Wheat ID 170 shahidameen.kmz</SimpleData>
+				<SimpleData name="COL52AAF054DE20A6B4">0</SimpleData>
+				<SimpleData name="COL52AAF054DEB005EF">0</SimpleData>
+				<SimpleData name="COL52AAF054DE86C829">-1</SimpleData>
+				<SimpleData name="COL52AAF054DE34BB9C">0</SimpleData>
+				<SimpleData name="COL52AAF054DEE9E1EB"></SimpleData>
+				<SimpleData name="COL52AAF054DF642409"></SimpleData>
+				<SimpleData name="COL52AAF054DF951C35">0.0171929</SimpleData>
+				<SimpleData name="COL52AAF054DFE485CC">1.53702e-05</SimpleData>
+			</SchemaData>
+		</ExtendedData>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						70.41499848100007,28.25294880800004,0 70.41577184200007,28.25294211100005,0 70.41579690000002,28.25130680000007,0 70.41576810400004,28.25024075000004,0 70.41614804900006,28.25023300600003,0 70.42033171100009,28.25023989800009,0 70.42020381000002,28.25360997500007,0 70.41497505300005,28.25349978900007,0 70.41499848100007,28.25294880800004,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+</Document>
+</kml>

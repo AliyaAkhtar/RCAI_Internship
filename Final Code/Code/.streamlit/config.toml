@@ -1,0 +1,7 @@
+# .streamlit/config.tomlstr
+[theme]
+primaryColor = "green"  
+backgroundColor = "white"  # Background color of the app
+secondaryBackgroundColor = "#f0f0f5"  # Background color for sidebar and other elements
+textColor = "black"  # Text color
+font = "sans serif"
